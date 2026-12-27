@@ -1,0 +1,46 @@
+# EdgeAgent-Sim robot, safety guardrail, sensor, and arena defaults.
+# Shared between the pure-Python raycast simulator and the ROS 2 / Gazebo backend.
+
+robot:
+  model: "turtlebot3_burger"
+  radius_m: 0.105
+  max_linear_vel_mps: 0.22
+  max_angular_vel_rps: 2.84
+  command_timeout_s: 0.5
+  control_dt_s: 0.1
+
+safety:
+  # Hard velocity clamps enforced inside the MCP server before publishing commands.
+  max_linear_clamp_mps: 0.20
+  max_angular_clamp_rps: 1.50
+  # Emergency proximity stop threshold measured from front-hemisphere LiDAR rays.
+  obstacle_stop_distance_m: 0.42
+  obstacle_slow_distance_m: 0.85
+  front_arc_half_angle_deg: 45.0
+  # Workspace geofence inside the 8m x 8m warehouse room (with margin from walls).
+  arena_half_extent_m: 3.65
+
+sensors:
+  camera:
+    width: 160
+    height: 120
+    hfov_deg: 62.2
+    near_clip_m: 0.08
+    far_clip_m: 12.0
+  lidar:
+    num_beams: 360
+    range_min_m: 0.12
+    range_max_m: 8.0
+    noise_std_m: 0.01
+
+perception:
+  # Backends: "color_edge" (CPU NumPy/Sobel fallback), "yolov8n", "smolvlm"
+  default_backend: "color_edge"
+  default_stop_distance_m: 1.0
+  stop_tolerance_m: 0.15
+  confidence_threshold: 0.45
+
+arena:
+  width_m: 8.0
+  height_m: 8.0
+  wall_height_m: 1.8

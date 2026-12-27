@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ROS 2 build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# RTL simulation outputs (keep curated summaries in rtl/results/)
+rtl/build/
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+obj_dir/
+rtl/tb/stimulus_*.hex
+rtl/tb/expected_*.hex
+
+# Model weights & caches
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+models/
+.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
