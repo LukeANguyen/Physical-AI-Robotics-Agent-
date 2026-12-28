@@ -1,0 +1,24 @@
+# Jetson Orin Nano / AGX Orin deployment image for EdgeAgent-Sim (JetPack 6.x / L4T R36)
+# Build on Jetson host: docker build -f docker/Dockerfile.jetson -t edgeagent-sim:jetson .
+FROM nvcr.io/nvidia/l4t-jetpack:r36.3.0
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3-pip python3-venv git curl \
+    iverilog verilator gtkwave \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace/edgeagent-sim
+COPY pyproject.toml README.md ./
+COPY configs ./configs
+COPY src ./src
+COPY ros2_ws ./ros2_ws
+COPY rtl ./rtl
+
+RUN python3 -m pip install --no-cache-dir --upgrade pip && \
+    python3 -m pip install --no-cache-dir -e ".[mcp]" && \
+    python3 -m pip install --no-cache-dir ultralytics opencv-python-headless onnx
+
+ENTRYPOINT ["python3", "-m", "edgeagent.mcp_server", "--backend", "ros2"]
