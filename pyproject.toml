@@ -42,6 +42,7 @@ dev = [
 
 [project.scripts]
 edgeagent-env = "edgeagent.config:cli_print_config"
+edgeagent-mcp = "edgeagent.mcp_server.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
