@@ -1,0 +1,25 @@
+{
+  "sim_backend": "raycast_sim",
+  "detector_backend": "color_edge",
+  "total_trials": 20,
+  "total_passed": 17,
+  "overall_pass_rate_pct": 85.0,
+  "positive_trial_count": 19,
+  "positive_success_count": 16,
+  "positive_success_rate_pct": 84.21,
+  "negative_control_count": 1,
+  "negative_control_pass_count": 1,
+  "mean_inference_latency_ms": 2.333,
+  "p95_inference_latency_ms": 5.702,
+  "mean_stop_distance_error_m": 0.2061,
+  "max_stop_distance_error_m": 0.9422,
+  "total_safety_overrides": 394,
+  "safety_overrides_by_kind": {
+    "proximity_slow": 69,
+    "emergency_stop": 18,
+    "proximity_stop": 307
+  },
+  "total_collisions": 0,
+  "total_mcp_tool_calls": 2138,
+  "note": "Executed end-to-end on Windows CPU using RaycastSimBackend + EdgeAgentToolExecutor + color_edge. Swap --detector yolov8n/smolvlm and --backend ros2 inside WSL2/Jetson for GPU VLM and live Gazebo physics metrics."
+}

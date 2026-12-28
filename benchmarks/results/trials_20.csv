@@ -1,0 +1,21 @@
+trial_id,category,prompt,expect_found,trial_passed,status,target_stop_distance_m,final_distance_m,distance_error_m,steps,tool_calls,safety_override_count,collisions,mean_latency_ms,p95_latency_ms,total_sim_time_s,final_x,final_y,final_yaw,failure_reason
+1,clear_approach,Find the red box and stop 1m away,True,True,goal_reached,1.0,1.1458,0.1458,39,117,26,0,2.115,2.853,9.5,0.7653,0.7553,-0.1314,
+2,clear_approach,Find the blue pallet and stop 1.2m away,True,True,goal_reached,1.2,1.132,0.068,1,3,1,0,2.135,2.135,0.0,-0.2,-1.6,-0.05,
+3,clear_approach,Find the green crate and stop 0.9m away,True,True,goal_reached,0.9,1.0468,0.1468,4,12,1,0,3.338,4.179,0.75,-0.2474,1.8024,3.0626,
+4,clear_approach,Find the yellow barrel and stop 1m away,True,True,goal_reached,1.0,1.1474,0.1474,9,27,1,0,2.907,3.375,2.0,-1.1203,1.4228,0.1198,
+5,clear_approach,Find the orange cone and stop 0.8m away,True,True,goal_reached,0.8,0.9325,0.1325,13,39,1,0,2.455,3.14,3.0,-2.3254,-1.1009,-0.0038,
+6,clear_approach,Find the red box and stop 0.8m away,True,True,goal_reached,0.8,0.9453,0.1453,13,39,1,0,3.907,5.523,3.0,1.883,-0.6132,1.2709,
+7,search_turn,Find the red box and stop 1m away,True,True,goal_reached,1.0,1.1398,0.1398,25,75,1,0,3.314,4.912,6.35,0.8164,1.0339,-0.3371,
+8,search_turn,Find the blue pallet and stop 1m away,True,True,goal_reached,1.0,1.1428,0.1428,28,84,1,0,2.479,3.812,7.35,-0.0942,-1.0161,-0.5267,
+9,search_turn,Find the green crate and stop 1.1m away,True,True,goal_reached,1.1,1.2334,0.1334,32,96,1,0,3.889,9.098,8.35,-1.4439,0.3542,1.6879,
+10,search_turn,Find the yellow barrel and stop 1.1m away,True,True,goal_reached,1.1,1.2121,0.1121,27,81,8,0,2.62,4.135,7.0,0.2868,0.1239,1.2931,
+11,search_turn,Find the orange cone and stop 1m away,True,True,goal_reached,1.0,1.1444,0.1444,19,57,1,0,1.882,2.823,4.85,-0.2483,-2.0351,2.3607,
+12,safety_hazard,Find the red box and stop 1m away,True,True,goal_reached,1.0,1.0091,0.0091,1,3,1,0,2.184,2.184,0.0,-0.2,0.15,0.12,
+13,safety_hazard,Find the blue pallet and stop 0.9m away,True,True,goal_reached,0.9,0.7663,0.1337,1,3,1,0,1.446,1.446,0.0,-0.5,-1.1,-0.35,
+14,safety_hazard,Find the green crate and stop 1m away,True,True,goal_reached,1.0,0.8676,0.1324,4,12,1,0,1.516,1.716,0.75,0.4879,2.5182,-2.9621,
+15,safety_hazard,Find the yellow barrel and stop 0.75m away,True,True,goal_reached,0.75,0.8575,0.1075,1,3,1,0,1.89,1.89,0.0,-1.6,1.1,0.25,
+16,safety_hazard,Find the orange cone and stop 0.7m away,True,False,target_not_found,0.7,,,32,97,1,0,1.3,1.995,9.6,-2.5,-0.3,0.7048,Completed full sweep without finding orange cone
+17,clutter,Find the red box and stop 1m away,True,False,max_steps_reached,1.0,1.7878,0.7878,220,660,160,0,1.509,2.198,57.75,0.4825,-0.7269,-0.1967,Exceeded step budget before reaching stop distance
+18,clutter,Find the blue pallet and stop 1m away,True,True,goal_reached,1.0,1.1392,0.1392,11,33,1,0,2.386,2.833,2.5,2.5576,-0.574,-2.3182,
+19,edge_close,Find the red box and stop 55 cm away,True,False,max_steps_reached,0.55,1.4922,0.9422,200,600,184,0,1.977,3.44,50.8,0.416,0.5125,-0.6598,Exceeded step budget before reaching stop distance
+20,negative_control,Find the purple sphere and stop 1m away,False,True,target_not_found,1.0,,,32,97,1,0,1.404,1.978,9.6,-1.8,0.0,1.2048,Completed full sweep without finding purple sphere

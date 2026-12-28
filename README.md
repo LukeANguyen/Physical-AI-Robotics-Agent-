@@ -4,7 +4,7 @@ A full-stack portfolio project combining **ROS 2 / Gazebo simulation**, a **safe
 
 ## Status
 
-Work in progress — Wave 4 (pluggable Color+Sobel / YOLOv8n / SmolVLM perception, NL task parser, agent loop, Jetson export & Dockerfile).
+Work in progress — Wave 5 (20-trial scripted benchmark harness, real telemetry CSV/JSON, and SVG plots).
 
 | Component | Target | Status |
 |---|---|---|
@@ -13,7 +13,7 @@ Work in progress — Wave 4 (pluggable Color+Sobel / YOLOv8n / SmolVLM perceptio
 | Gazebo warehouse world & simulator backend | `ros2_ws/`, `src/edgeagent/sim/` | Ready |
 | MCP server & safety guardrails | `src/edgeagent/mcp_server/` | Ready |
 | Perception loop (Color+Sobel / YOLOv8n / SmolVLM) | `src/edgeagent/perception/`, `docker/`, `scripts/` | Ready |
-| 20-trial benchmark harness | `benchmarks/` | Planned |
+| 20-trial benchmark harness | `benchmarks/` | Ready |
 | SystemVerilog FIFO + 3×3 Sobel RTL & verification | `rtl/` | Planned |
 | CI, walkthrough tutorial & 2-min demo script | `.github/`, `docs/` | Planned |
 
