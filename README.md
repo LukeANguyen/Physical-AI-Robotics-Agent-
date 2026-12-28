@@ -4,7 +4,7 @@ A full-stack portfolio project combining **ROS 2 / Gazebo simulation**, a **safe
 
 ## Status
 
-Work in progress — Wave 5 (20-trial scripted benchmark harness, real telemetry CSV/JSON, and SVG plots).
+Work in progress — Wave 6 (parameterized SystemVerilog streaming FIFO, 3×3 line buffer, Sobel/convolution engine, and top-level accelerator).
 
 | Component | Target | Status |
 |---|---|---|
@@ -14,7 +14,8 @@ Work in progress — Wave 5 (20-trial scripted benchmark harness, real telemetry
 | MCP server & safety guardrails | `src/edgeagent/mcp_server/` | Ready |
 | Perception loop (Color+Sobel / YOLOv8n / SmolVLM) | `src/edgeagent/perception/`, `docker/`, `scripts/` | Ready |
 | 20-trial benchmark harness | `benchmarks/` | Ready |
-| SystemVerilog FIFO + 3×3 Sobel RTL & verification | `rtl/` | Planned |
+| SystemVerilog FIFO + 3×3 Sobel RTL | `rtl/src/`, `rtl/Makefile` | Ready |
+| Golden model & self-checking verification | `rtl/tb/`, `rtl/scripts/`, `rtl/results/` | Planned |
 | CI, walkthrough tutorial & 2-min demo script | `.github/`, `docs/` | Planned |
 
 ## Quick Start
