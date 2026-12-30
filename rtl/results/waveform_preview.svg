@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="466" viewBox="0 0 960 466" font-family="Consolas, monospace">
+<rect width="960" height="466" fill="#0f172a" rx="12"/>
+<text x="24" y="30" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">EdgeAgent-Sim RTL Waveform — Real Icarus Verilog VCD Capture (around first m_sof)</text>
+<text x="24" y="49" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Window: 675 ns – 935 ns   |   Source: edge_accel.vcd (vvp simulation)</text>
+<line x1="143.5" y1="62" x2="143.5" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="174.4" y1="62" x2="174.4" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="205.3" y1="62" x2="205.3" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="236.2" y1="62" x2="236.2" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="267.2" y1="62" x2="267.2" y2="422" stroke="#1e293b" stroke-width="1"/>
+<text x="267.2" y="440" fill="#64748b" font-size="9.5" text-anchor="middle">720ns</text>
+<line x1="298.1" y1="62" x2="298.1" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="329.0" y1="62" x2="329.0" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="359.9" y1="62" x2="359.9" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="390.8" y1="62" x2="390.8" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="421.8" y1="62" x2="421.8" y2="422" stroke="#1e293b" stroke-width="1"/>
+<text x="421.8" y="440" fill="#64748b" font-size="9.5" text-anchor="middle">770ns</text>
+<line x1="452.7" y1="62" x2="452.7" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="483.6" y1="62" x2="483.6" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="514.5" y1="62" x2="514.5" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="545.5" y1="62" x2="545.5" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="576.4" y1="62" x2="576.4" y2="422" stroke="#1e293b" stroke-width="1"/>
+<text x="576.4" y="440" fill="#64748b" font-size="9.5" text-anchor="middle">820ns</text>
+<line x1="607.3" y1="62" x2="607.3" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="638.2" y1="62" x2="638.2" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="669.2" y1="62" x2="669.2" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="700.1" y1="62" x2="700.1" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="731.0" y1="62" x2="731.0" y2="422" stroke="#1e293b" stroke-width="1"/>
+<text x="731.0" y="440" fill="#64748b" font-size="9.5" text-anchor="middle">870ns</text>
+<line x1="761.9" y1="62" x2="761.9" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="792.8" y1="62" x2="792.8" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="823.8" y1="62" x2="823.8" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="854.7" y1="62" x2="854.7" y2="422" stroke="#1e293b" stroke-width="1"/>
+<line x1="885.6" y1="62" x2="885.6" y2="422" stroke="#1e293b" stroke-width="1"/>
+<text x="885.6" y="440" fill="#64748b" font-size="9.5" text-anchor="middle">920ns</text>
+<line x1="916.5" y1="62" x2="916.5" y2="422" stroke="#1e293b" stroke-width="1"/>
+<rect x="16" y="62" width="928" height="40" fill="#131c31" opacity="0.7"/>
+<text x="116" y="85.0" fill="#cbd5e1" font-size="12" text-anchor="end">clk</text>
+<path d="M 128.0 68.0 L 143.5 68.0 L 143.5 94.0 L 158.9 94.0 L 158.9 68.0 L 174.4 68.0 L 174.4 94.0 L 189.8 94.0 L 189.8 68.0 L 205.3 68.0 L 205.3 94.0 L 220.8 94.0 L 220.8 68.0 L 236.2 68.0 L 236.2 94.0 L 251.7 94.0 L 251.7 68.0 L 267.2 68.0 L 267.2 94.0 L 282.6 94.0 L 282.6 68.0 L 298.1 68.0 L 298.1 94.0 L 313.5 94.0 L 313.5 68.0 L 329.0 68.0 L 329.0 94.0 L 344.5 94.0 L 344.5 68.0 L 359.9 68.0 L 359.9 94.0 L 375.4 94.0 L 375.4 68.0 L 390.8 68.0 L 390.8 94.0 L 406.3 94.0 L 406.3 68.0 L 421.8 68.0 L 421.8 94.0 L 437.2 94.0 L 437.2 68.0 L 452.7 68.0 L 452.7 94.0 L 468.2 94.0 L 468.2 68.0 L 483.6 68.0 L 483.6 94.0 L 499.1 94.0 L 499.1 68.0 L 514.5 68.0 L 514.5 94.0 L 530.0 94.0 L 530.0 68.0 L 545.5 68.0 L 545.5 94.0 L 560.9 94.0 L 560.9 68.0 L 576.4 68.0 L 576.4 94.0 L 591.8 94.0 L 591.8 68.0 L 607.3 68.0 L 607.3 94.0 L 622.8 94.0 L 622.8 68.0 L 638.2 68.0 L 638.2 94.0 L 653.7 94.0 L 653.7 68.0 L 669.2 68.0 L 669.2 94.0 L 684.6 94.0 L 684.6 68.0 L 700.1 68.0 L 700.1 94.0 L 715.5 94.0 L 715.5 68.0 L 731.0 68.0 L 731.0 94.0 L 746.5 94.0 L 746.5 68.0 L 761.9 68.0 L 761.9 94.0 L 777.4 94.0 L 777.4 68.0 L 792.8 68.0 L 792.8 94.0 L 808.3 94.0 L 808.3 68.0 L 823.8 68.0 L 823.8 94.0 L 839.2 94.0 L 839.2 68.0 L 854.7 68.0 L 854.7 94.0 L 870.2 94.0 L 870.2 68.0 L 885.6 68.0 L 885.6 94.0 L 901.1 94.0 L 901.1 68.0 L 916.5 68.0 L 916.5 94.0 L 932.0 94.0" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+<rect x="16" y="102" width="928" height="40" fill="#0f172a" opacity="0.7"/>
+<text x="116" y="125.0" fill="#cbd5e1" font-size="12" text-anchor="end">rst_n</text>
+<path d="M 128.0 108.0 L 932.0 108.0" fill="none" stroke="#22c55e" stroke-width="1.8"/>
+<rect x="16" y="142" width="928" height="40" fill="#131c31" opacity="0.7"/>
+<text x="116" y="165.0" fill="#cbd5e1" font-size="12" text-anchor="end">s_valid</text>
+<path d="M 128.0 148.0 L 932.0 148.0" fill="none" stroke="#22c55e" stroke-width="1.8"/>
+<rect x="16" y="182" width="928" height="40" fill="#0f172a" opacity="0.7"/>
+<text x="116" y="205.0" fill="#cbd5e1" font-size="12" text-anchor="end">s_ready</text>
+<path d="M 128.0 188.0 L 932.0 188.0" fill="none" stroke="#f59e0b" stroke-width="1.8"/>
+<rect x="16" y="222" width="928" height="40" fill="#131c31" opacity="0.7"/>
+<text x="116" y="245.0" fill="#cbd5e1" font-size="12" text-anchor="end">s_data</text>
+<rect x="128.0" y="228.0" width="46.4" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="151.2" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0xDD</text>
+<rect x="174.4" y="228.0" width="525.7" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="437.2" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0xDA</text>
+<rect x="700.1" y="228.0" width="30.9" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="715.5" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0xA6</text>
+<rect x="731.0" y="228.0" width="30.9" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="746.5" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0x45</text>
+<rect x="761.9" y="228.0" width="30.9" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="777.4" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0x35</text>
+<rect x="792.8" y="228.0" width="92.8" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="839.2" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0x33</text>
+<rect x="885.6" y="228.0" width="30.9" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<text x="901.1" y="244.5" fill="#a78bfa" font-size="9" text-anchor="middle">0x97</text>
+<rect x="916.5" y="228.0" width="15.5" height="26.0" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" rx="3"/>
+<rect x="16" y="262" width="928" height="40" fill="#0f172a" opacity="0.7"/>
+<text x="116" y="285.0" fill="#cbd5e1" font-size="12" text-anchor="end">m_valid</text>
+<path d="M 128.0 294.0 L 375.4 294.0 L 375.4 268.0 L 932.0 268.0" fill="none" stroke="#22c55e" stroke-width="1.8"/>
+<rect x="16" y="302" width="928" height="40" fill="#131c31" opacity="0.7"/>
+<text x="116" y="325.0" fill="#cbd5e1" font-size="12" text-anchor="end">m_ready</text>
+<path d="M 128.0 308.0 L 932.0 308.0" fill="none" stroke="#f59e0b" stroke-width="1.8"/>
+<rect x="16" y="342" width="928" height="40" fill="#0f172a" opacity="0.7"/>
+<text x="116" y="365.0" fill="#cbd5e1" font-size="12" text-anchor="end">m_sof</text>
+<path d="M 128.0 361.0 L 375.4 361.0 L 375.4 348.0 L 406.3 348.0 L 406.3 374.0 L 932.0 374.0" fill="none" stroke="#22c55e" stroke-width="1.8"/>
+<rect x="16" y="382" width="928" height="40" fill="#131c31" opacity="0.7"/>
+<text x="116" y="405.0" fill="#cbd5e1" font-size="12" text-anchor="end">m_data</text>
+<rect x="128.0" y="388.0" width="247.4" height="26.0" fill="#1e293b" stroke="#34d399" stroke-width="1.2" rx="3"/>
+<text x="251.7" y="404.5" fill="#34d399" font-size="9" text-anchor="middle">XX</text>
+<rect x="375.4" y="388.0" width="463.8" height="26.0" fill="#1e293b" stroke="#34d399" stroke-width="1.2" rx="3"/>
+<text x="607.3" y="404.5" fill="#34d399" font-size="9" text-anchor="middle">0x14</text>
+<rect x="839.2" y="388.0" width="30.9" height="26.0" fill="#1e293b" stroke="#34d399" stroke-width="1.2" rx="3"/>
+<text x="854.7" y="404.5" fill="#34d399" font-size="9" text-anchor="middle">0xE8</text>
+<rect x="870.2" y="388.0" width="61.8" height="26.0" fill="#1e293b" stroke="#34d399" stroke-width="1.2" rx="3"/>
+<text x="901.1" y="404.5" fill="#34d399" font-size="9" text-anchor="middle">0xFF</text>
+<text x="480" y="456" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="middle">Open full interactive trace locally with: gtkwave rtl/build/edge_accel.vcd rtl/waveforms/edge_accel.gtkw</text>
+</svg>

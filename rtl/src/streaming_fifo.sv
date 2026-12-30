@@ -84,11 +84,11 @@ module streaming_fifo #(
                 default: count <= count;
             endcase
 
-            // Sticky diagnostic flags if downstream violates ready/valid protocol externally
-            if (s_valid && full && !rd_fire) begin
+            // Sticky error flags (remain 0 under valid AXI-Stream ready/valid handshakes)
+            if (wr_fire && full) begin
                 overflow_err <= 1'b1;
             end
-            if (m_ready && empty && !wr_fire) begin
+            if (rd_fire && empty) begin
                 underflow_err <= 1'b1;
             end
         end

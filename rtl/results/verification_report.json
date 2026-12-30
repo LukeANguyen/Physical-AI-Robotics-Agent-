@@ -1,0 +1,77 @@
+{
+  "simulator": "Icarus Verilog 12.0 (-g2012 -Wall)",
+  "sva_note": "Immediate assertions run natively in Icarus Verilog 12.0; concurrent SVA properties are guarded under `ifdef USE_SVA for Verilator (--assert) and commercial simulators.",
+  "image_size": "32x32 input -> 30x30 valid interior output (900 pixels/frame)",
+  "fifo_testbench": {
+    "checked": 382,
+    "mismatches": 0,
+    "overflow_guard": 1,
+    "underflow_guard": 1,
+    "status": "PASS"
+  },
+  "reset_recovery": "RESET_RECOVERY: PASS aborted_pixels=110 fifo_cleared=1",
+  "accelerator_tests": [
+    {
+      "name": "warehouse_sobel_clean",
+      "checked": 900,
+      "mismatches": 0,
+      "total_cycles": 1029,
+      "active_in": 1024,
+      "active_out": 900,
+      "stall_cycles": 0,
+      "sof_ok": 1,
+      "eof_ok": 1,
+      "fifo_err": 0,
+      "throughput_px_per_cycle": 0.8746
+    },
+    {
+      "name": "warehouse_thresh_stall",
+      "checked": 900,
+      "mismatches": 0,
+      "total_cycles": 1522,
+      "active_in": 1024,
+      "active_out": 900,
+      "stall_cycles": 528,
+      "sof_ok": 1,
+      "eof_ok": 1,
+      "fifo_err": 0,
+      "throughput_px_per_cycle": 0.5913
+    },
+    {
+      "name": "gaussian_blur_stall",
+      "checked": 900,
+      "mismatches": 0,
+      "total_cycles": 1716,
+      "active_in": 1024,
+      "active_out": 900,
+      "stall_cycles": 722,
+      "sof_ok": 1,
+      "eof_ok": 1,
+      "fifo_err": 0,
+      "throughput_px_per_cycle": 0.5245
+    },
+    {
+      "name": "sharpen_rand_stall",
+      "checked": 900,
+      "mismatches": 0,
+      "total_cycles": 1614,
+      "active_in": 1024,
+      "active_out": 900,
+      "stall_cycles": 622,
+      "sof_ok": 1,
+      "eof_ok": 1,
+      "fifo_err": 0,
+      "throughput_px_per_cycle": 0.5576
+    }
+  ],
+  "python_hex_crosscheck": {
+    "sobel_mismatches": 0,
+    "threshold_mismatches": 0
+  },
+  "overall": {
+    "total_checked": 3600,
+    "total_mismatches": 0,
+    "pass_rate_pct": 100.0,
+    "STATUS": "PASS"
+  }
+}

@@ -4,7 +4,7 @@ A full-stack portfolio project combining **ROS 2 / Gazebo simulation**, a **safe
 
 ## Status
 
-Work in progress — Wave 6 (parameterized SystemVerilog streaming FIFO, 3×3 line buffer, Sobel/convolution engine, and top-level accelerator).
+Work in progress — Wave 7 (bit-exact Python golden model, self-checking SystemVerilog testbenches, real `iverilog`/`vvp` verification, GTKWave layout, and VCD waveform preview).
 
 | Component | Target | Status |
 |---|---|---|
@@ -15,7 +15,8 @@ Work in progress — Wave 6 (parameterized SystemVerilog streaming FIFO, 3×3 li
 | Perception loop (Color+Sobel / YOLOv8n / SmolVLM) | `src/edgeagent/perception/`, `docker/`, `scripts/` | Ready |
 | 20-trial benchmark harness | `benchmarks/` | Ready |
 | SystemVerilog FIFO + 3×3 Sobel RTL | `rtl/src/`, `rtl/Makefile` | Ready |
-| Golden model & self-checking verification | `rtl/tb/`, `rtl/scripts/`, `rtl/results/` | Planned |
+| Golden model & self-checking verification | `rtl/tb/`, `rtl/scripts/`, `rtl/results/`, `rtl/waveforms/` | Ready |
+| CI, walkthrough tutorial & 2-min demo script | `.github/`, `docs/` | Planned |
 | CI, walkthrough tutorial & 2-min demo script | `.github/`, `docs/` | Planned |
 
 ## Quick Start

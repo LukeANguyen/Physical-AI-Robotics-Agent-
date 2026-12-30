@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave signal layout for EdgeAgent-Sim edge_accel_top verification
+[*] Usage: gtkwave build/edge_accel.vcd waveforms/edge_accel.gtkw
+[*]
+[timestart] 600000
+[size] 1280 720
+[pos] -1 -1
+*-15.0 750000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 240
+[signals_width] 210
+[sst_expanded] 1
+@28
+tb_edge_accel.clk
+tb_edge_accel.rst_n
+tb_edge_accel.mode[1:0]
+tb_edge_accel.thresh_en
+@200
+-Input Stream (AXI-Stream-style)
+@28
+tb_edge_accel.s_valid
+tb_edge_accel.s_ready
+@22
+tb_edge_accel.s_data[7:0]
+@24
+tb_edge_accel.in_fifo_occ[4:0]
+@200
+-Output Stream (Sobel / Blur / Sharpen)
+@28
+tb_edge_accel.m_valid
+tb_edge_accel.m_ready
+tb_edge_accel.m_sof
+tb_edge_accel.m_eof
+@22
+tb_edge_accel.m_data[7:0]
+@24
+tb_edge_accel.out_fifo_occ[4:0]
+@200
+-Diagnostics & Performance Counters
+@28
+tb_edge_accel.fifo_error
+@24
+tb_edge_accel.perf_total_cycles[31:0]
+tb_edge_accel.perf_stall_cycles[31:0]
+tb_edge_accel.perf_input_pixels[31:0]
+tb_edge_accel.perf_output_pixels[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
