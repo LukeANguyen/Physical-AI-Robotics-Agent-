@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install RTL simulation tools (iverilog, verilator)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends iverilog verilator
+
+      - name: Install Python package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Run unit, MCP stdio, benchmark smoke, RTL, and HIL tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run 20-trial benchmark harness
+        run: python benchmarks/run_benchmark.py --output-dir /tmp/edgeagent_bench
+
+      - name: Lint SystemVerilog RTL with Verilator (SVA enabled)
+        continue-on-error: true
+        run: |
+          verilator --lint-only -Wall --assert -DUSE_SVA --top-module edge_accel_top \
+            rtl/src/streaming_fifo.sv \
+            rtl/src/line_buffer_3x3.sv \
+            rtl/src/sobel_filter_3x3.sv \
+            rtl/src/edge_accel_top.sv
